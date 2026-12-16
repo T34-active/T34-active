@@ -1,8 +1,8 @@
 ### Hi, I'm 720 · T34-active
 
-**Vue Frontend Engineer · MDN zh-CN Contributor · Payment / Onboarding Systems · Shenzhen**
+**Product Engineer · Payment & Onboarding Systems · MDN zh-CN Core Contributor · Shenzhen**
 
-Building admin & merchant-facing web apps (Vue / TypeScript). Currently contributing Chinese docs to [MDN Web Docs](https://github.com/mdn/translated-content), and shipping payment / self-onboarding products in production.
+Shipping payment and self-onboarding products end to end (Vue / TypeScript), and contributing Chinese docs to [MDN Web Docs](https://github.com/mdn/translated-content).
 
 **[Personal site →](https://t34-active.github.io/)** — selected work, delivery numbers and open-source record, in Chinese.
 
@@ -13,10 +13,10 @@ Building admin & merchant-facing web apps (Vue / TypeScript). Currently contribu
 ### What I'm focused on
 
 - **MDN Chinese docs** — translating & updating Web platform pages for zh-CN  
-  → [my PRs on mdn/translated-content](https://github.com/mdn/translated-content/pulls?q=is%3Apr+author%3AT34-active)
+  → [783 merged PRs on mdn/translated-content](https://github.com/mdn/translated-content/pulls?q=is%3Apr+author%3AT34-active+is%3Amerged)
 - **Vue admin & business systems** — templates, forms, wizard flows, docs-first delivery  
   → [admin-template](https://github.com/T34-active/admin-template)
-- **Open to roles** — frontend / full-stack around Vue, TypeScript, payment & onboarding tooling (`hireable`)
+- **Open to roles** — product engineering / web platform around payment systems, Vue & TypeScript (`hireable`)
 
 ---
 
