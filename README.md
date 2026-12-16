@@ -4,6 +4,8 @@
 
 Building admin & merchant-facing web apps (Vue / TypeScript). Currently contributing Chinese docs to [MDN Web Docs](https://github.com/mdn/translated-content), and shipping payment / self-onboarding products in production.
 
+**[Personal site →](https://t34-active.github.io/)** — selected work, delivery numbers and open-source record, in Chinese.
+
 ![Visitor Count](https://komarev.com/ghpvc/?username=T34-active&color=ff69b4)
 
 ---
@@ -22,6 +24,7 @@ Building admin & merchant-facing web apps (Vue / TypeScript). Currently contribu
 
 | Project | What it signals |
 | --- | --- |
+| [t34-active.github.io](https://t34-active.github.io/) | Personal site — selected work, delivery details, GitHub activity |
 | [mdn/translated-content](https://github.com/mdn/translated-content) | Open-source docs contribution (Mozilla / MDN) |
 | [admin-template](https://github.com/T34-active/admin-template) | Vue management-system starter |
 | [stDesign](https://github.com/T34-active/stDesign) | UI component exploration (TypeScript) |
